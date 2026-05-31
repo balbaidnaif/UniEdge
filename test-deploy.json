@@ -1,0 +1,13 @@
+{
+  "function_id": "httpbingo",
+  "image": "httpbingo_v1.0",
+  "memory_mb": 64,
+  "cpu_shares": 500,
+  "health": {
+    "path": "/",
+    "port": 8080,
+    "interval_sec": 5,
+    "timeout_sec": 2,
+    "failure_threshold": 3
+  }
+}
